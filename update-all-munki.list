@@ -1,5 +1,5 @@
 AutoPkg-Release.munki
-munkitools6.munki
+munkitools7.munki
 Adium.munki
 iTerm2.munki
 GIMP-x86_64.munki
@@ -8,9 +8,9 @@ LibreOffice-x86_64.munki
 LibreOffice-aarch64.munki
 NextcloudDesktopClient.munki
 ProfileCreator.munki
-FirefoxSignedPkg.munki
+Firefox.munki
 GoogleChromePkg.munki
-ThunderbirdSignedPkg.munki
+Thunderbird.munki
 VLC.munki
 Wireshark.munki
 Signal.munki
